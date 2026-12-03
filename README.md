@@ -2,6 +2,10 @@
 
 **C Programming Mini Project | B.Tech CSE (Semester 1)**
 
+**Team:** CodeX | **Batch:** B-31
+
+**Members:** Kushagra Pant (SAP ID 590038898), Ravi Darmal (SAP ID 590039177), Dhairya Dogra (SAP ID 590037060).
+
 ## Problem statement
 Build a menu-driven C application that loads canteen items, unit prices, and live stock counts from an external file (`menu.txt`), allows a user to order multiple items while blocking orders once stock reaches `0`, applies a student discount and GST, prints an itemized receipt, saves billing history to `bills.txt`, and supports updating item stock directly in `menu.txt`.
 
