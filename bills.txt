@@ -1,0 +1,3 @@
+Items: 10 | Subtotal: Rs. 315.00 | Discount: Rs. 31.50 | GST: Rs. 14.18 | Final: Rs. 297.68
+Items: 3 | Subtotal: Rs. 150.00 | Discount: Rs. 0.00 | GST: Rs. 7.50 | Final: Rs. 157.50
+Items: 40 | Subtotal: Rs. 800.00 | Discount: Rs. 80.00 | GST: Rs. 36.00 | Final: Rs. 756.00

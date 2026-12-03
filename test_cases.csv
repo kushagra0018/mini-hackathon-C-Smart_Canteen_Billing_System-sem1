@@ -1,0 +1,13 @@
+Test_ID,Scenario,Input,Expected_Output,Status
+TC01,Single item (2x Masala Chai) student,1 -> 1 -> 2 -> 0 -> 1,Final Payable Amount: Rs. 28.35 & stock reduced by 2 in menu.txt,PASS
+TC02,Single item (2x Masala Chai) non-student,1 -> 1 -> 2 -> 0 -> 0,Final Payable Amount: Rs. 31.50 & stock reduced by 2 in menu.txt,PASS
+TC03,Multi-item (3x Samosa + 1x Cold Coffee) student,1 -> 2 -> 3 -> 5 -> 1 -> 0 -> 1,Final Payable Amount: Rs. 103.95,PASS
+TC04,Multi-item (2x Paneer Roll + 2x Mineral Water) non-student,1 -> 4 -> 2 -> 8 -> 2 -> 0 -> 0,Final Payable Amount: Rs. 189.00,PASS
+TC05,Same item added twice (3x Maggi Noodles) student,1 -> 6 -> 1 -> 6 -> 2 -> 0 -> 1,Final Payable Amount: Rs. 113.40,PASS
+TC06,Order item when stock is 0,1 -> <out_of_stock_id>,Sorry! <Item> is OUT OF STOCK. Cannot order.,PASS
+TC07,Order quantity exceeding available stock,1 -> 1 -> 999,Invalid quantity! Only <X> available.,PASS
+TC08,Restock item via Option 4 (updateStock),4 -> 2 -> 15,Stock updated! New stock saved to menu.txt,PASS
+TC09,Finish order with 0 items,1 -> 0,No items ordered. Returning to menu.,PASS
+TC10,Alphabetic menu input,abc,Invalid input! Try again.,PASS
+TC11,Unknown menu option,9,Invalid choice!,PASS
+TC12,Billing history persistence in bills.txt,3,------- BILLING HISTORY -------,PASS
